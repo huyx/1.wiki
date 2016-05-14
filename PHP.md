@@ -1,5 +1,6 @@
 ## PHP
 
+- [Awesome PHP](https://github.com/ziadoz/awesome-php)
 - [Composer](https://getcomposer.org/)
 - [Composer 中文网](http://www.phpcomposer.com/)
 - [Packagist 中国全量镜像](http://pkg.phpcomposer.com/)
