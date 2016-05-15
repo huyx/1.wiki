@@ -17,6 +17,8 @@
 - [Free Online IDE and Terminal](http://www.tutorialspoint.com/codingground.htm)
 - [Cloud9](http://c9.io/)
 
-其他
+API
 
 - [JSON API](http://jsonapi.org/)
+- [HTTP API Design Guide](https://github.com/interagent/http-api-design)
+- [RESTful API 设计参考文献列表](https://github.com/aisuhua/restful-api-design-references)
