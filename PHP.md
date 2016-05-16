@@ -1,11 +1,15 @@
 # PHP
 
-## 链接
+链接
 
 - [Awesome PHP](https://github.com/ziadoz/awesome-php)
 - [Composer](https://getcomposer.org/)
 - [Composer 中文网](http://www.phpcomposer.com/)
 - [Packagist 中国全量镜像](http://pkg.phpcomposer.com/)
+
+概念
+
+- 依赖注入（Dependency Injection）
 
 ## Composer
 
