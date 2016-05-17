@@ -8,6 +8,13 @@
   - [[CentOS]]
 - [[Android]]
 
+Awesome
+
+- [Awesome](https://github.com/sindresorhus/awesome)
+- [Awesome PHP](https://github.com/ziadoz/awesome-php)
+- [Awesome REST](https://github.com/marmelab/awesome-rest)
+- [Awesome 搜索 @ GitHub](https://github.com/search?o=desc&q=awesome&s=stars&type=Repositories&utf8=%E2%9C%93)
+
 编程语言
 
 - [[PHP]]
