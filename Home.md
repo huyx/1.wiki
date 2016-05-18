@@ -11,9 +11,12 @@
 Awesome
 
 - [Awesome](https://github.com/sindresorhus/awesome)
-- [Awesome PHP](https://github.com/ziadoz/awesome-php)
-- [Awesome REST](https://github.com/marmelab/awesome-rest)
 - [Awesome 搜索 @ GitHub](https://github.com/search?o=desc&q=awesome&s=stars&type=Repositories&utf8=%E2%9C%93)
+- [Awesome PHP](https://github.com/ziadoz/awesome-php)
+- [Awesome Python](https://github.com/vinta/awesome-python)
+- [Awesome Python 中文版](https://github.com/jobbole/awesome-python-cn)
+- [Awesome REST](https://github.com/marmelab/awesome-rest)
+- [Awesome WPO](https://github.com/davidsonfellipe/awesome-wpo) -- Web 性能优化（Web Performance Optimization）
 
 编程语言
 
