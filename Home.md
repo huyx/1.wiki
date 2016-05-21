@@ -21,6 +21,7 @@ Awesome
 编程语言
 
 - [[PHP]]
+- [[JavaScript]]
 
 在线IDE
 
