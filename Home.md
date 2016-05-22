@@ -15,6 +15,9 @@ Awesome
 - [Awesome PHP](https://github.com/ziadoz/awesome-php)
 - [Awesome Python](https://github.com/vinta/awesome-python)
 - [Awesome Python 中文版](https://github.com/jobbole/awesome-python-cn)
+- [Awesome JavaScript](https://github.com/sorrycc/awesome-javascript)
+- [Awesome JavaScript 中文版](https://github.com/jobbole/awesome-javascript-cn)
+- [Awesome jQuery](https://github.com/peterkokot/awesome-jquery)
 - [Awesome REST](https://github.com/marmelab/awesome-rest)
 - [Awesome WPO](https://github.com/davidsonfellipe/awesome-wpo) -- Web 性能优化（Web Performance Optimization）
 
