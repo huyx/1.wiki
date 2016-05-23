@@ -26,6 +26,12 @@ Awesome
 - [[PHP]]
 - [[JavaScript]]
 
+IDE
+
+- [[PhpStorm]]
+- [[PyCharm]] [[PyCharm Edu]]
+- [[DataGrip]]
+
 在线IDE
 
 - [Free Online IDE and Terminal](http://www.tutorialspoint.com/codingground.htm)
