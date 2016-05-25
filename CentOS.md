@@ -25,3 +25,10 @@
 也可以安装 php-fpm SAPI（包括 opcode cache）
 
     yum install php56w-fpm php56w-opcache
+
+### 启动/停止 apache2
+
+    systemctl start httpd.service
+    systemctl stop httpd.service
+
+!!疑问!! 停止 httpd 并不能生效，为什么呢？
