@@ -26,9 +26,26 @@
 
     yum install php56w-fpm php56w-opcache
 
+### 安装 PHP 其他软件包
+
+软件包              | 作用
+---                | ---
+php56w-pdo         | PDO
+php56w-mysql       | MySQL
+php56w-pecl-xdebug | Xdebug
+
 ### 启动/停止 apache2
 
     systemctl start httpd.service
     systemctl stop httpd.service
     systemctl restart httpd.service
     systemctl reload httpd.service
+
+### 让 .htaccess 中的 mod_rewrite 生效
+
+    <Directory "/var/www/html/api">
+        AllowOverride FileInfo
+        Require all granted
+    </Directory>
+
+注意其中的 **AllowOverride FileInfo**
