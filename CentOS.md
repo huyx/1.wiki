@@ -30,5 +30,5 @@
 
     systemctl start httpd.service
     systemctl stop httpd.service
-
-!!疑问!! 停止 httpd 并不能生效，为什么呢？
+    systemctl restart httpd.service
+    systemctl reload httpd.service
