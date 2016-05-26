@@ -7,7 +7,7 @@
   - [[Ubuntu]]
   - [[CentOS]]
 - [[Android]]
-- [[MinGW]]
+- [[MinGW]] [[MSYS]]
 
 Awesome
 
