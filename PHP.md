@@ -13,6 +13,11 @@
 
 ## Composer
 
+### 全局安装 composer
+
+    curl -sS https://getcomposer.org/installer | php
+    mv composer.phar /usr/local/bin/composer
+
 ### 使用国内镜像的方法
 
 修改 composer 的全局配置文件（推荐方式）
