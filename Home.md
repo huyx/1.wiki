@@ -1,12 +1,13 @@
 # 一心一意
 
-操作系统
+操作系统/环境
 
 - [[Windows]]
 - [[Linux]]
   - [[Ubuntu]]
   - [[CentOS]]
 - [[Android]]
+- [[MinGW]]
 
 Awesome
 
