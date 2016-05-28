@@ -13,3 +13,22 @@
 ### 百度地图开发
 
 * [C#调用百度地图API经验分享（四）](http://blog.csdn.net/kkkkkxiaofei/article/details/8663377) -- 其中有 C# 和 JavaScript 交互
+
+## 代码 TIPS
+
+### 程序框架
+
+    // A skeleton of a C# program 
+    using System;
+    namespace YourNamespace
+    {
+        class YourClass { }
+        struct YourStruct { }
+        interface IYourInterface { }
+        delegate int YourDelegate();
+        enum YourEnum { }
+
+        class YourMainClass {
+            static int Main(string[] args) { }
+        }
+    }
