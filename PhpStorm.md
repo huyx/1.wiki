@@ -21,6 +21,7 @@ Edit an item from the Project or another tree view | F4
 显示选中符号的用法 | Ctrl + Shift + F7
 代码展开/折叠 | Ctrl + 数字键盘的 +/-
 显示可用的**重构** | Ctrl + Shift + Alt + T
+**多光标**编辑 | Alt+J, Alt+Shift+J, Ctrl+Alt+Shift+J
 
 ## 常用快捷键
 
