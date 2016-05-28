@@ -1,6 +1,8 @@
 ## 链接
 
-* [C# 的家](https://msdn.microsoft.com/en-us/library/kx37x362.aspx)
+* [C# ](https://msdn.microsoft.com/en-us/library/kx37x362.aspx)
+* [C# 中文](https://msdn.microsoft.com/zh-CN/library/kx37x362.aspx)
+* [C# Programming Guide](https://msdn.microsoft.com/en-us/library/67ef8sbd.aspx)
 
 ## C# 项目
 
