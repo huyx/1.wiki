@@ -1,3 +1,7 @@
+资料
+
+* [jQuery API documentation at your fingertips](http://blog.jetbrains.com/webide/2012/08/tips-on-jquery-development-in-webstorm/) -- 如何配置 jQuery 支持
+
 ## 不可不用的快捷键
 
 原文：[Keyboard Shortcuts You Cannot Miss](https://www.jetbrains.com/help/phpstorm/2016.1/keyboard-shortcuts-you-cannot-miss.html)
