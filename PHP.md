@@ -17,6 +17,11 @@
 - [monolog](https://github.com/Seldaek/monolog)
 - [php-console](https://github.com/barbushin/php-console)
 
+工具
+
+- [phpDocumentor](https://www.phpdoc.org/)
+- [apigen](http://apigen.org/) -- 比较好用
+
 ## 技巧
 
 ### 保存密码，校验密码
