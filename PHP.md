@@ -16,3 +16,22 @@
 
 - [monolog](https://github.com/Seldaek/monolog)
 - [php-console](https://github.com/barbushin/php-console)
+
+## 技巧
+
+### 保存密码，校验密码
+
+用到的函数：
+
+* password_hash
+* password_verify
+
+特点：
+
+* 要求 PHP 5.5.0 及以上版本
+* 自动加盐，对于同一个密码，每次 hash 结果不同
+
+参考:
+
+* http://www.php.net/manual/en/book.password.php
+* https://phpbestpractices.org/#passwords
