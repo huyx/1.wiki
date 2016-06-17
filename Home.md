@@ -1,12 +1,6 @@
 # 一心一意
 
-学习
-
-- [[学习-正在读的书]]
-- [[《MySQL技术内幕：SQL编程》]]
-- [[锋利的jQuery]]
-- [PHP 之道](http://laravel-china.github.io/php-the-right-way/)
-- [Bootstrap 中文网](http://www.bootcss.com/)
+[[备忘]] | [[学习]]
 
 操作系统
 
