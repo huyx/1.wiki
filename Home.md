@@ -61,5 +61,5 @@ API 设计
 工具
 
 - [Programmer's Notepad](http://www.pnotepad.org/)
-- [Vagrant](https://www.vagrantup.com/)
+- [[Vagrant]]
 - [Docker](https://www.docker.com/)
