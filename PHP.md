@@ -1,12 +1,20 @@
 # PHP
 
-链接
+笔记
+
+[[Composer]]
+
+常用链接
 
 - [Awesome PHP](https://github.com/ziadoz/awesome-php)
-- [[Composer]]
 - [Composer 官网](https://getcomposer.org/)
 - [Composer 中文网](http://www.phpcomposer.com/)
 - [Packagist 中国全量镜像](http://pkg.phpcomposer.com/)
+
+技术
+
+- [PHP The Right Way](http://www.phptherightway.com/) | [PHP 之道](http://laravel-china.github.io/php-the-right-way/)
+- [PHP Best Practices](https://phpbestpractices.org)
 
 概念
 
