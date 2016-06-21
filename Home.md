@@ -33,6 +33,7 @@ Awesome
 - [[PHP]]
 - [[JavaScript]]
 - [[C#]]
+- [[Python]]
 
 IDE
 
