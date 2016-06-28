@@ -14,6 +14,7 @@
 
 - [[MinGW]] [[MSYS]]
 - [[Apache]]
+- [[Chrome]]
 
 Awesome
 
