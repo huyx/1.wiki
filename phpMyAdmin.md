@@ -14,9 +14,8 @@
 
 ### 配置 phpMyAdmin
 
-创建 config 目录
-
-http://xxx/phpMyAdmin/setup/
+* 创建 config 目录
+* 访问 `http://xxx/phpMyAdmin/setup/`
 
 ### 注意
 
