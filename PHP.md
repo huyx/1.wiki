@@ -25,6 +25,8 @@
 
 - [monolog](https://github.com/Seldaek/monolog)
 - [php-console](https://github.com/barbushin/php-console)
+- [symfony/debug] -- 调试工具，使用简单
+- [tracy/tracy] -- 调试工具，使用简单，功能更强大
 
 工具
 
