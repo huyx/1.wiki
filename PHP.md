@@ -2,8 +2,7 @@
 
 笔记
 
-[[Composer]]
-[[phpMyAdmin]]
+[[Composer]] | [[phpMyAdmin]] | [[Xdebug]]
 
 常用链接
 
