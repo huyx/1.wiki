@@ -69,3 +69,10 @@ PHPStoram 中选择 "Run/Start Listening for PHP Debug Connections"。
 如果服务器和开发环境在同一个局域网内，**remote_connect_back** 可能是一个不错的选择。
 
 但是如果不再同一个局域网内，服务器无法直接访问，则设置了 remote_connect_back 就掉坑里了，因为 Xdebug 并不会连接 remove_host 指定的服务器，而是直接连接发起 http 请求的计算机。
+
+## 注意事项
+
+1. 使用 `ssh -N -R ...` 执行端口转发
+2. remote_connect_back 和 remote_host 不相容
+  * 在局域网内可以使用 remote_connect_back
+  * 远程需要使用 remote_host 配合端口转发
