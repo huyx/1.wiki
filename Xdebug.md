@@ -53,7 +53,12 @@
 
 建立 ssh 隧道:
 
-    ssh -R 9000:localhost:9000 username@host
+    ssh -N -R 9000:localhost:9000 username@host
+
+说明:
+
+* `-N` 表示只进行端口转发，不执行远程命令
+* `-R` 反向端口转发
 
 PHPStoram 中选择 "Run/Start Listening for PHP Debug Connections"。
 
