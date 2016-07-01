@@ -1,6 +1,7 @@
 参考:
 
 * https://php-built.com/installing-xdebug-for-php7/
+* [Xdebug 配合 PHPStorm 的三种工作模式](http://blog.sina.com.cn/s/blog_6262a50e0102wxfw.html)
 
 ## Ubuntu 上安装 Xdebug
 
