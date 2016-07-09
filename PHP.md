@@ -2,7 +2,7 @@
 
 笔记
 
-[[Composer]] | [[phpMyAdmin]] | [[Xdebug]]
+[[Composer]] | [[phpMyAdmin]] | [[Xdebug]] | [[PHPUnit]] | [[PHP_CodeSniffer]] | [[PHP-CS-Fixer]]
 
 常用链接
 
