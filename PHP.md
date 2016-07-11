@@ -11,10 +11,11 @@
 - [Composer 中文网](http://www.phpcomposer.com/)
 - [Packagist 中国全量镜像](http://pkg.phpcomposer.com/)
 
-技术
+技术、文档
 
 - [PHP The Right Way](http://www.phptherightway.com/) | [PHP 之道](http://laravel-china.github.io/php-the-right-way/)
 - [PHP Best Practices](https://phpbestpractices.org)
+- [How to change configuration settings](http://php.net/manual/en/configuration.changes.php) | [怎样修改配置设定](http://php.net/manual/zh/configuration.changes.php)
 
 概念
 
