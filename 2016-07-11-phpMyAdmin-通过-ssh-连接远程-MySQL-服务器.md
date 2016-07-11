@@ -33,3 +33,4 @@
 ## 参考
 
 * http://stackoverflow.com/questions/15773731/ssh-tunnel-via-phpmyadmin
+* http://stackoverflow.com/questions/16801573/how-to-access-remote-server-with-local-phpmyadmin-client/23270907#23270907
