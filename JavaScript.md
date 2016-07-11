@@ -1,6 +1,5 @@
-链接
+## 链接
 
-- [[jQuery]]
 - [[Airbnb Javascript Style Guide]]
 - [Awesome JavaScript](https://github.com/sorrycc/awesome-javascript)
 - [Awesome JavaScript 中文版](https://github.com/jobbole/awesome-javascript-cn)
