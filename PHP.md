@@ -10,6 +10,7 @@
 - [Composer 官网](https://getcomposer.org/)
 - [Composer 中文网](http://www.phpcomposer.com/)
 - [Packagist 中国全量镜像](http://pkg.phpcomposer.com/)
+- [PSR](http://www.php-fig.org/psr/) | [中文版](https://github.com/PizzaLiu/PHP-FIG)
 
 技术、文档
 
