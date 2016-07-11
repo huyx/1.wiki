@@ -16,6 +16,7 @@
 
 - [PHP The Right Way](http://www.phptherightway.com/) | [PHP 之道](http://laravel-china.github.io/php-the-right-way/)
 - [PHP Best Practices](https://phpbestpractices.org)
+- [DesignPatternsPHP](https://github.com/domnikl/DesignPatternsPHP)
 - [How to change configuration settings](http://php.net/manual/en/configuration.changes.php) | [怎样修改配置设定](http://php.net/manual/zh/configuration.changes.php)
 
 概念
