@@ -3,7 +3,7 @@
 笔记
 
 * [[Composer]] | [[PECL]] | [[phpMyAdmin]] | [[Xdebug]] | [[PHPUnit]] | [[PHP_CodeSniffer]] | [[PHP-CS-Fixer]]
-* [[PhpRedis]]
+* [[PhpRedis]] | [[Seaslog]]
 
 常用链接
 
