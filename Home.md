@@ -1,7 +1,11 @@
 # 一心一意
 
+常用
+
 * [[备忘]] | [[学习]] | [[在线工具]] | [[包管理器]]
 * [[jQuery]] | [[Vue.js]] | [[Bootstrap]] | [[Postman]]
+* [**DevDocs**](http://devdocs.io/) | [httpbin(1)](http://httpbin.org/) | [JSON Blob](https://jsonblob.com/)
+* [JSFiddle](http://jsfiddle.net/)
 
 操作系统
 
