@@ -1,7 +1,7 @@
 # 一心一意
 
 * [[备忘]] | [[学习]] | [[在线工具]] | [[包管理器]]
-* [[jQuery]] | [[Vue.js]] | [[Bootstrap]]
+* [[jQuery]] | [[Vue.js]] | [[Bootstrap]] | [[Postman]]
 
 操作系统
 
