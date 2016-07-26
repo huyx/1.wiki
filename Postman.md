@@ -1,6 +1,9 @@
 ## 资料、链接
 
 * [Postman](https://www.getpostman.com/)
+ - https://www.getpostman.com/docs/sandbox
+* [lodash](https://lodash.com/)
+* [sugar](https://sugarjs.com/)
 
 文章
 
