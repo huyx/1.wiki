@@ -4,6 +4,11 @@
 
 * https://github.com/caoqianli/httpcap
 
+说明
+
+* PY3K 下有问题 —— 2016-07-29
+* 使用增加了 `--force` 参数的分支： `pip install git+https://github.com/huyx/httpcap`
+
 安装
 
     pip install httpcap
@@ -15,3 +20,4 @@
     parse-live -vvb -dapi.mysite.com
 
 其他用法参见软件主页
+
