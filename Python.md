@@ -2,3 +2,4 @@
 
 * pip: `python get-pip.py`
 * pyreadline
+* [[scapy]]
