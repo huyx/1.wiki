@@ -7,6 +7,11 @@
 * [**DevDocs**](http://devdocs.io/) | [httpbin(1)](http://httpbin.org/) | [JSON Blob](https://jsonblob.com/)
 * [JSFiddle](http://jsfiddle.net/)
 
+工具
+
+- [[Vagrant]] | [Docker](https://www.docker.com/)
+- [[httpcap]] | [[jq]]
+
 操作系统
 
 - [[Windows]]
@@ -58,10 +63,3 @@ API 设计
 - [HTTP API Design Guide](https://github.com/interagent/http-api-design)
 - [RESTful API 设计参考文献列表](https://github.com/aisuhua/restful-api-design-references)
 - [slate](https://github.com/tripit/slate) -- API 静态文档生成工具
-
-工具
-
-- [Programmer's Notepad](http://www.pnotepad.org/)
-- [[Vagrant]]
-- [Docker](https://www.docker.com/)
-- [[httpcap]]
