@@ -12,12 +12,15 @@
 安装
 
     pip install httpcap
+    # 或安装带 --force 参数的分支
+    pip install git+https://github.com/huyx/httpcap
 
 用法
 
     parse-live -vvb
     parse-live -vvb -u/api/
     parse-live -vvb -dapi.mysite.com
+    parse-libe -vvbf -u/api/
 
 其他用法参见软件主页
 
