@@ -2,3 +2,9 @@
 
 - [lantern](https://github.com/getlantern/lantern)
 - [Git](https://git-scm.com/)
+
+## Windows 命令行工具
+
+* tasklist
+* netstat
+* find, findstr
