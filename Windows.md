@@ -8,3 +8,7 @@
 * tasklist
 * netstat
 * find, findstr
+
+## TIPS
+
+* netstat 显示进程号: `-o` 参数
