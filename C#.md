@@ -11,6 +11,7 @@
 * [C# 中文](https://msdn.microsoft.com/zh-CN/library/kx37x362.aspx)
 * [C# Programming Guide](https://msdn.microsoft.com/en-us/library/67ef8sbd.aspx)
 * [WPF Tutorial](http://wpftutorial.net/Home.html)
+* [Professional C# 5.0 and .NET 4.5.1](http://www.wrox.com/WileyCDA/WroxTitle/Professional-C-5-0-and-NET-4-5-1.productCd-1118833031,descCd-DOWNLOAD.html) -- 书中示例代码下载
 
 ## C# 项目
 
