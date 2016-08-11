@@ -28,8 +28,9 @@
 
 - [monolog](https://github.com/Seldaek/monolog)
 - [php-console](https://github.com/barbushin/php-console)
-- [symfony/debug] -- 调试工具，使用简单
+- symfony/debug -- 调试工具，使用简单
 - [tracy/tracy] -- 调试工具，使用简单，功能更强大
+- [hashids/hashids](https://github.com/ivanakimov/hashids.php) -- 把整数数组编码、解码，支持很多语言：PHP, Javascript, Python, ...
 
 工具
 
