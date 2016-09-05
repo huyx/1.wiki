@@ -1,2 +1,25 @@
 * [主页](http://vuejs.org/) | [中文主页](http://cn.vuejs.org/)
 * [Vue.js 专业中文社区](http://www.vue-js.com/)
+
+* [ES6的模块化](http://es6.ruanyifeng.com/#docs/module)
+
+    import {firstName, lastName, year} from './profile';
+
+    export var year = 1958;
+
+    var firstName = 'Michael';
+    var lastName = 'Jackson';
+
+    export {firstName, lastName};
+
+    export {
+      v1 as streamV1,
+      v2 as streamV2,
+      v2 as streamLatestVersion
+    };
+
+    // export-default.js
+    export default function () {
+      console.log('foo');
+    }
+
