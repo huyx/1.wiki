@@ -7,6 +7,8 @@
 * [[vuex]]
 * [[vue-resource]]
 * [ES6的模块化](http://es6.ruanyifeng.com/#docs/module)
+* [Learn ES2015](https://babeljs.io/docs/learn-es2015/)
+* [ECMAScript 6](https://github.com/lukehoban/es6features)
 
 其他：
 
