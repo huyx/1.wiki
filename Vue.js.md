@@ -1,12 +1,14 @@
+资源：
+
 * [主页](http://vuejs.org/) | [中文主页](http://cn.vuejs.org/)
 * [Vue.js 专业中文社区](http://www.vue-js.com/)
-
 * [[vue-loader]]
 * [[vue-router]]
 * [[vuex]]
 * [[vue-resource]]
-
 * [ES6的模块化](http://es6.ruanyifeng.com/#docs/module)
+
+其他：
 
     import {firstName, lastName, year} from './profile';
 
