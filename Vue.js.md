@@ -35,3 +35,31 @@
       console.log('foo');
     }
 
+Vue.js 笔记
+
+	is
+	lazy | number | debounce
+	track-by
+	click.stop.prevent.capture.self
+	keyup.enter.tab.delete.esc.space,up.down.left.right
+	keyup.a.b.c...
+	transitions
+	.sync | .once
+	$on | $emit | $dispatch | $broadcast
+	v-ref
+	slot
+	vm.$nextTick() | Vue.nextTick()
+	get | set | cache
+	Vue.directive(id, definition)
+	mixins
+
+	自定义事件
+	自定义指令
+	编译作用域
+	内容分发 API  slot
+	动态组件 is
+	异步组件
+
+	var child = parent.$refs.profile
+
+	nav | aside | article | section | header | hgroup | footer
