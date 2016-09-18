@@ -13,6 +13,20 @@
 * [Learn ES2015](https://babeljs.io/docs/learn-es2015/)
 * [ECMAScript 6](https://github.com/lukehoban/es6features)
 
+TIPS：
+
+    <!-- binding an object of attributes -->
+    <div v-bind="{ id: someProp, 'other-attr': otherProp }"></div>
+
+    // v-ref
+    <comp v-ref:child></comp>
+
+    // access from parent:
+    this.$refs.child
+
+    // Dynamic Components
+    <component :is="componentId"></component>
+
 其他：
 
     import {firstName, lastName, year} from './profile';
