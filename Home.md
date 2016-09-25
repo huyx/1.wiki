@@ -5,6 +5,7 @@
 * [[参考手册]] | [[效率手册]] | [[WhatIs]] | [[烂熟于心]]
 * [[教育]]
 * [[备忘]] | [[学习]] | [[在线工具]] | [[包管理器]] | [GitHub Wiki 帮助](https://help.github.com/categories/wiki/)
+* [[JavaScript]] | [[HTML5]]
 * [[jQuery]] | [[Vue.js]] | [[Bootstrap]] | [[Postman]] | [[Git]] | [[MySQL]]
 * [**DevDocs**](http://devdocs.io/) | [httpbin(1)](http://httpbin.org/) | [JSON Blob](https://jsonblob.com/)
 * [JSFiddle](http://jsfiddle.net/)
