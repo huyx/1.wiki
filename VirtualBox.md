@@ -1,5 +1,7 @@
 # VirtualBox 中安装 Ubuntu 虚拟机并配置文件共享
 
+**!! 安装后，有时出现共享目录无法加载的现象，最后决定放弃，采用 VMWare Player !!**
+
 ## 安装 VirtualBox
 
 访问 https://www.virtualbox.org/ 下载最新版 VirtualBox，安装。
