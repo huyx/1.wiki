@@ -14,7 +14,7 @@
 
 - [[Vagrant]] | [[Docker]]
 - [[httpcap]] | [[jq]]
-- [[VirtualBox]]
+- [[VirtualBox]] | [[VMWare Player]]
 
 操作系统
 
