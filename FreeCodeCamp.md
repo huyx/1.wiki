@@ -9,4 +9,5 @@
 
 ### 记录
 
+* [[FreeCodeCamp > Vocabulary]]
 * [[FreeCodeCamp > 2017-1-10]]
