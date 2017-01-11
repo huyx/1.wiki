@@ -1,6 +1,6 @@
 # 一心一意
 
-[[FreeCodeCamp]]
+[[FreeCodeCamp]] | [[PureVPN]]
 
 常用
 
