@@ -10,4 +10,5 @@
 ### 记录
 
 * [[FreeCodeCamp > Vocabulary]]
-* [[FreeCodeCamp > 2017-1-10]] -- 下一步 [Create a Set of Radio Buttons](https://www.freecodecamp.com/challenges/create-a-set-of-radio-buttons)
+* [[FreeCodeCamp > 2017-1-10]] -- Next [Create a Set of Radio Buttons](https://www.freecodecamp.com/challenges/create-a-set-of-radio-buttons)
+* [[FreeCodeCamp > 2017-1-11]] -- Next [Target HTML Elements with Selectors Using jQuery](https://www.freecodecamp.com/challenges/target-html-elements-with-selectors-using-jquery)
