@@ -1,6 +1,6 @@
 # 一心一意
 
-[[FreeCodeCamp]] | [[PureVPN]] | [[HAR]]
+[[FreeCodeCamp]] | [[PureVPN]] | [[HAR]] | [[Chrome DevTools]]
 
 常用
 
